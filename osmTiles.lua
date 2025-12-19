@@ -1453,7 +1453,7 @@ local function makeRequiredDirectory(file, dir)
 end
 
 local TileSets = {
-	OSMTiles = { Name="OSMTiles", URLFormat="http://tile.openstreetmap.org/%i/%i/%i.png" },
+	OSMTiles = { Name="OSMTiles", URLFormat="https://tile.openstreetmap.org/%i/%i/%i.png" },
 	LynnsTiles = { Name="LynnsTiles", URLFormat="http://ldeffenb.dnsalias.net:6360/osm/%i/%i/%i.png" },
 	CTNPS = {Name='CT-NPS', URLFormat='http://s3-us-west-1.amazonaws.com/ctvisitor/nps/%i/%i/%i.png' },
 	CTVisitor = {Name='CT-Visitor', URLFormat='http://s3-us-west-1.amazonaws.com/ctfun/visitor/%i/%i/%i.png' },
@@ -2282,3 +2282,4 @@ osmTiles:insertControl(tileGroup.zoomGroup.bwControl, true)
 end
 
 return osmTiles
+
